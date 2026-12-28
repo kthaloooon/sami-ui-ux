@@ -48,6 +48,28 @@
 
 - Verify the exact breakpoints on a real narrow width and on desktop, and confirm the desktop layout did not change when only mobile was asked for.
 
+## Calendar and tasks
+
+- Design the calendar as one clear surface. Month, week and day views share the same header, navigation arrows mirror correctly in Arabic RTL, today is visibly marked in every palette and mode, and the selected day is distinct from today.
+
+- Keep calendar cells calm and consistent. Day numbers align to one corner, event chips use the theme radius and theme colors with readable text, overflow shows a quiet more count, and empty days stay empty without decoration.
+
+- Show working hours and shifts as readable time blocks, morning and evening separated, with sun and clock cues where they help, never as cluttered text rows.
+
+- Make date pickers match the field they belong to. The picker panel uses the theme radius, shadow and colors, its day cells match the calendar, and it stays inside the viewport on mobile.
+
+- Design tasks as scannable rows or cards. Title first, then due date, priority and status as quiet chips in theme colors, with a clear done state that dims and strikes through without hiding the task.
+
+- Give every task state a visible form, new, in progress, done, overdue and cancelled, using the existing success, warning and error states instead of invented colors.
+
+- Keep task actions reachable without clutter. Complete, edit and delete sit in one consistent place per row, destructive actions confirm, and completing a task offers undo.
+
+- Connect calendar and tasks. A task with a due date appears on its calendar day, overdue tasks surface first, and filtering by status, priority or date never loses the user's place.
+
+- Handle empty calendar and task states with one calm message and one clear action to add the first event or task, in the same style as other empty states in the product.
+
+- Verify calendar and tasks in Arabic and English, light and dark, desktop and mobile, including week start, month boundaries, long titles and many events on one day.
+
 ## Verify before showing
 
 - Inspect your own work before presenting it. Screenshot desktop and mobile, light and dark, Arabic and English, and compare element by element against the user's screenshots and reference.
